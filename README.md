@@ -65,7 +65,7 @@ Portfolio: [sajjad-ahmed02.github.io/Portfolio](https://sajjad-ahmed02.github.io
 
 | Project | Tech Stack | Description |
 |---------|------------|-------------|
-| **Crowdfunding Platform** | React, Flask, PostgreSQL | Full-stack platform with campaign management, real-time updates, donations, and a RAG-based assistant |
+| **[Crowdfunding Platform](https://github.com/Sajjad-Ahmed02/Crowd-Funding)** | React, Flask, PostgreSQL | Full-stack platform with campaign management, real-time updates, donations, and a RAG-based assistant |
 | **[Resolvix](https://github.com/Sajjad-Ahmed02/Resolvix)** | React, FastAPI, PostgreSQL, pgvector, Docker | AI customer support platform where the agent answers only from data it is allowed to see: customer-scoped tool calling, cited policy answers via semantic search, cookie-based JWT auth, and an admin console |
 | **[RAG-MedQuad](https://github.com/Sajjad-Ahmed02/RAG-MedQuad)** | Python, LangChain, ChromaDB, FastAPI, Streamlit, Groq | Medical question-answering chatbot over the MedQuAD dataset, with retrieval-grounded answers, chunking-strategy comparison, and RAGAS evaluation |
 
