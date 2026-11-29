@@ -1,6 +1,8 @@
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0a2a0a,50:0d4a1a,100:0a2a0a&amp;height=200&amp;section=header&amp;text=Sajjad%20Ahmed&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=45&amp;desc=Software%20%26%20AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Computer%20Scientist&amp;descAlignY=65&amp;descSize=16&amp;descColor=cccccc&amp;animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0a2a0a,50:0d4a1a,100:0a2a0a&amp;height=200&amp;section=header&amp;text=Sajjad%20Ahmed&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=45&amp;desc=Software%20and%20AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Computer%20Scientist&amp;descAlignY=65&amp;descSize=16&amp;descColor=cccccc&amp;animation=fadeIn" />
 </div>
+
 
 
 ## About
