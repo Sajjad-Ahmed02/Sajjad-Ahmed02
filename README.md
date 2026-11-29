@@ -1,10 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2a0a,50:0d4a1a,100:0a2a0a&height=200&section=header&text=Sajjad%20Ahmed&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Backend%20Software%20Engineer%20%7C%20Machine%20Learning%20%7C%20Computer%20Scientist&descAlignY=65&descSize=16&descColor=cccccc&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2a0a,50:0d4a1a,100:0a2a0a&height=200&section=header&text=Sajjad%20Ahmed&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=AI%20%26%20Software%20Engineer%20%7C%20Machine%20Learning%20%7C%20Computer%20Scientist&descAlignY=65&descSize=16&descColor=cccccc&animation=fadeIn" />
 </div>
 
-## Technical Expertise
+## About
 
-### **Core Technologies**
+AI and software engineer focused on building production-grade web applications and integrating machine learning models into real products. My work spans full-stack development, backend architecture, and end-to-end ML pipelines.
+
+Portfolio: [sajjad-ahmed02.github.io/Portfolio](https://sajjad-ahmed02.github.io/Portfolio/)
+
+---
+
+## Technical Expertise
 
 <div align="center">
 
@@ -34,7 +40,7 @@
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 </p>
 
-**AI/ML**
+**AI / ML**
 <p>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -44,56 +50,39 @@
 
 </div>
 
-### **Key Competencies**
-- ⚡ **Full-Stack Architecture**: MERN & PERN stack applications
-- 🤖 **Machine Learning**: 3 certifications | End-to-end ML pipeline development
-- 📐 **Scalable Systems**: Database optimization, API design, system architecture
-- 🎨 **UI/UX Engineering**: Responsive design, accessibility, performance optimization
-- 🔐 **Best Practices**: Clean code, security, testing
+### Key Competencies
+
+- **Full-stack architecture:** MERN and PERN stack applications
+- **Machine learning:** Three certifications and end-to-end ML pipeline development
+- **Scalable systems:** Database optimization, API design, and system architecture
+- **UI engineering:** Responsive design, accessibility, and performance optimization
+- **Engineering practices:** Clean code, security, and testing
 
 ---
 
-## Notable Projects
+## Selected Projects
 
-| Project | Tech Stack | Highlights |
-|---------|-----------|-----------|
-| **Full-Stack CrowdFunding Platform** | React JS, Flask, PostgreSQL | Real-time campaigns, updates, donations, RAG |
-| **ML-Powered Classification System** | Python, scikit-learn | Pipeline with 90%+ accuracy |
-| **Event Management System** | React JS, Node.js | Events display, booking event seat |
-
----
-
-## Current Trajectory
-
-- 🏗️ Architecting **scalable backend systems**
-- 🤖 Integrating **AI models** into web applications
-- 📚 Mastering **system design** and **distributed systems**
+| Project | Tech Stack | Description |
+|---------|------------|-------------|
+| **Crowdfunding Platform** | React, Flask, PostgreSQL | Full-stack platform with campaign management, real-time updates, donations, and a RAG-based assistant |
+| **SocialTribe** | [Add tech stack] | [Add one-line description] |
+| **Code Review** | [Add tech stack] | [Add one-line description] |
 
 ---
 
-## 🐍 Contribution Snake
+## Current Focus
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sajjad-Ahmed02/Sajjad-Ahmed02/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sajjad-Ahmed02/Sajjad-Ahmed02/output/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Sajjad-Ahmed02/Sajjad-Ahmed02/output/github-snake.svg" />
-  </picture>
-</div>
+- Designing scalable backend systems
+- Integrating AI models into web applications
+- Studying system design and distributed systems
 
 ---
 
-## 🌐 Let's Connect
+## Contact
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajjad-ahmed-7904952b0/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sajjad-Ahmed02)
-
----
-
-### ✨ *"Code with purpose. Build with passion. Scale with precision."*
-
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="50" height="50" alt="coding" />
 
 </div>
